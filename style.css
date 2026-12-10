@@ -1,6 +1,6 @@
 body{
     font-family: "Yu Gothic", sans-serif;
-    max-width: 1200px;
+    max-width: 1100px;
     margin: auto;
     padding: 20px;
     background: #f5f6f8;
@@ -91,9 +91,11 @@ td{
 }
 
 .notice{
-    <!--
+    background:white;
+    border-left:5px solid #ffcc00;
+}
+.notice-2{
     background:#fff7cc;
-    -->
     border-left:5px solid #ffcc00;
     padding:15px;
     margin:20px 0;
