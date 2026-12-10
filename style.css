@@ -61,3 +61,31 @@ td{
 .button:hover{
     background:#00448a;
 }
+
+.button{
+    display:inline-block;
+    padding:8px 16px;
+    background:#005bac;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+.button:hover{
+    background:#003d7a;
+}
+
+.lead{
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+<!--白いカード-->
+.card{
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+    margin-bottom:20px;
+}
