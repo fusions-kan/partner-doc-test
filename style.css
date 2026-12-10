@@ -48,3 +48,16 @@ td{
     padding:10px;
     border:1px solid #cccccc;
 }
+
+.button{
+    display:inline-block;
+    padding:8px 16px;
+    background:#005bac;
+    color:white;
+    text-decoration:none;
+    border-radius:4px;
+}
+
+.button:hover{
+    background:#00448a;
+}
