@@ -1,0 +1,11 @@
+body{
+    font-family: "Yu Gothic", sans-serif;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    background: #f5f6f8;
+}
+
+h1{
+    color:#005bac;
+}
