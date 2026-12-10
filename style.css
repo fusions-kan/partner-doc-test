@@ -1,5 +1,5 @@
 body{
-    font-family: "Yu Gothic", sans-serif;
+    font-family: "MS UI Gothic", sans-serif;
     max-width: 1100px;
     margin: auto;
     padding: 20px;
@@ -104,5 +104,5 @@ td{
     background:#fff7cc;
     border-left:5px solid #ffcc00;
     padding:15px;
-    margin:10px 0;
+    margin:2px 0;
 }
