@@ -106,3 +106,18 @@ td{
     padding:15px;
     margin:2px 0;
 }
+
+.notice-red{
+    color:#a94442;
+    background:#f9e2e2;
+    padding:15px;
+    border-left:5px solid #d9534f;
+}
+
+.section-card{
+    background:white;
+    padding:20px;
+    margin:20px 0;
+    border-radius:10px;
+    box-shadow:0 2px 6px rgba(0,0,0,.08);
+}
