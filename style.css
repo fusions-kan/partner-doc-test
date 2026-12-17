@@ -186,3 +186,12 @@ tr:hover {
 .button:hover {
     background: #003d7a;
 }
+
+/* お知らせと資料一覧の間隔を調整 */
+.card {
+    margin-bottom: 10px;
+}
+
+.section-card {
+    margin-top: 10px;
+}
