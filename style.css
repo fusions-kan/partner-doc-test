@@ -81,7 +81,7 @@ td{
     margin-bottom:30px;
 }
 
-<!--白いカード-->
+/* 白いカード */
 .card{
     background:white;
     padding:20px;
@@ -121,6 +121,68 @@ td{
     border-radius:10px;
     box-shadow:0 2px 6px rgba(0,0,0,.08);
 }
+/* 資料一覧テーブルの改善 */
 
-border-radius
-box-shadow
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+/* 表の見出し */
+th {
+    background: #005bac;
+    color: white;
+    padding: 14px 12px;
+    text-align: center;
+    border: 1px solid #005bac;
+}
+
+/* 表のセル */
+td {
+    padding: 14px 12px;
+    border: 1px solid #dddddd;
+    vertical-align: middle;
+}
+
+/* 資料名は左寄せ */
+td:first-child {
+    text-align: left;
+    width: 60%;
+}
+
+/* 閲覧・ダウンロード列は中央寄せ */
+td:nth-child(2),
+td:nth-child(3) {
+    text-align: center;
+    width: 20%;
+}
+
+/* 交互に背景色を変更 */
+tr:nth-child(even) {
+    background: #f2f7fc;
+}
+
+/* マウスを乗せた行 */
+tr:hover {
+    background: #e8f2fb;
+}
+
+/* PDF・PPTXボタン */
+.button {
+    display: inline-block;
+    min-width: 65px;
+    padding: 8px 14px;
+    background: #005bac;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* ボタンにマウスを乗せたとき */
+.button:hover {
+    background: #003d7a;
+}
