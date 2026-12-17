@@ -195,3 +195,8 @@ tr:hover {
 .section-card {
     margin-top: 10px;
 }
+
+/* 資料名用 */
+td:first-child {
+    font-size: 16px;
+}
