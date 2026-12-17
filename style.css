@@ -196,7 +196,94 @@ tr:hover {
     margin-top: 10px;
 }
 
-/* 資料名用 */
+/* スマートフォン対応 */
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .card,
+    .section-card {
+        padding: 15px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th,
+    td {
+        padding: 8px 5px;
+    }
+
+    td:first-child {
+        width: 50%;
+        overflow-wrap: anywhere;
+    }
+
+    td:nth-child(2),
+    td:nth-child(3) {
+        width: 25%;
+    }
+
+    .button {
+        min-width: 0;
+        padding: 8px 6px;
+        font-size: 12px;
+    }
+}
+
+/* PCの資料名 */
 td:first-child {
-    font-size: 16px;
+    font-size: 18px;
+}
+
+/* スマートフォンの資料名 */
+@media screen and (max-width: 600px) {
+    td:first-child {
+        font-size: 15px;
+    }
+}
+
+/* カテゴリー別目次 */
+.category-nav {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.category-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 0;
+}
+
+.category-nav li {
+    margin-bottom: 10px;
+}
+
+.category-nav a {
+    color: #005bac;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.category-nav a:hover {
+    text-decoration: underline;
+}
+
+/* ページ内リンクの移動を滑らかにする */
+html {
+    scroll-behavior: smooth;
 }
